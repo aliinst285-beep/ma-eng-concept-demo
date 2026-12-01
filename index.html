@@ -5,19 +5,23 @@
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>Modern Academy Engineering - Concept Redesign (Demo)</title>
 <meta name="robots" content="noindex">
+<meta name="theme-color" content="#06231c">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;700;800;900&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="style.css">
 </head>
 <body>
-<div class="demo-tag" title="Unofficial concept redesign. Not affiliated with Modern Academy. Content from public pages of eng.modern-academy.edu.eg." id="demoTag">Demo site</div>
+<div class="progress" id="progress"></div>
+<div class="demo-tag" title="Unofficial concept redesign. Not affiliated with Modern Academy. Content from public pages of eng.modern-academy.edu.eg.">Demo site</div>
 <div class="banner" id="banner"><span data-i18n="banner"></span> <a href="https://eng.modern-academy.edu.eg" target="_blank" rel="noopener" data-i18n="official"></a> <button id="closeBanner" aria-label="close">×</button></div>
-<header class="nav">
-  <a class="brand" href="#/"><span class="logo">MA</span><span><b data-i18n="name"></b><small data-i18n="sub"></small></span></a>
-  <button class="burger" id="burger" aria-label="menu">☰</button>
+<header class="nav" id="nav">
+  <a class="brand" href="#/"><span class="logo"><svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 9l9-5 9 5-9 5-9-5z"/><path d="M7 11.5V16c0 1.5 2.2 3 5 3s5-1.5 5-3v-4.5"/></svg></span><span class="bt"><b data-i18n="name"></b><small data-i18n="sub"></small></span></a>
+  <button class="burger" id="burger" aria-label="menu"><i></i><i></i><i></i></button>
   <nav id="menu">
     <a href="#/" data-i18n="nav_home"></a>
     <a href="#/about" data-i18n="nav_about"></a>
-    <div class="dd"><a href="#/departments" data-i18n="nav_depts"></a>
-      <div class="ddm" id="ddDepts"></div></div>
+    <div class="dd"><a href="#/departments" data-i18n="nav_depts"></a><div class="ddm" id="ddDepts"></div></div>
     <a href="#/news" data-i18n="nav_news"></a>
     <a href="#/research" data-i18n="nav_research"></a>
     <a href="#/quality" data-i18n="nav_quality"></a>
@@ -30,7 +34,7 @@
 <main id="app"></main>
 <footer>
   <div class="wrap fgrid">
-    <div><b data-i18n="name"></b><p data-i18n="foot_note"></p></div>
+    <div><div class="brand light"><span class="logo"><svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 9l9-5 9 5-9 5-9-5z"/><path d="M7 11.5V16c0 1.5 2.2 3 5 3s5-1.5 5-3v-4.5"/></svg></span><span class="bt"><b data-i18n="name"></b></span></div><p data-i18n="foot_note"></p></div>
     <div><b data-i18n="links"></b>
       <a href="https://eng.modern-academy.edu.eg/university/student/login.aspx" target="_blank" rel="noopener" data-i18n="portal"></a>
       <a href="https://eng.modern-academy.edu.eg/university/student/lib.aspx" target="_blank" rel="noopener" data-i18n="library"></a>
